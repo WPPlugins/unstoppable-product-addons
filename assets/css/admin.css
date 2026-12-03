@@ -1,0 +1,794 @@
+/**
+ * Unstoppable Product Addons - Admin Styles
+ *
+ * @package Unstoppable_Product_Addons
+ */
+
+/* =====================================================
+   TAB NAVIGATION
+   ===================================================== */
+.upad-tabs-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    margin: 20px 0;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.upad-tab-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: #50575e;
+    font-size: 14px;
+    font-weight: 500;
+    border-right: 1px solid #c3c4c7;
+    transition: all 0.15s ease;
+}
+
+.upad-tab-link:last-child {
+    border-right: none;
+}
+
+.upad-tab-link:hover {
+    background: #f6f7f7;
+    color: #2271b1;
+}
+
+.upad-tab-link.active {
+    background: #2271b1;
+    color: #fff;
+}
+
+.upad-tab-link .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+/* Responsive tabs */
+@media (max-width: 960px) {
+    .upad-tabs-nav {
+        flex-direction: column;
+    }
+    .upad-tab-link {
+        border-right: none;
+        border-bottom: 1px solid #c3c4c7;
+    }
+    .upad-tab-link:last-child {
+        border-bottom: none;
+    }
+}
+
+.upad-tab-content {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+/* Settings Page */
+.upad-settings-wrap .nav-tab-wrapper {
+    margin-bottom: 1em;
+}
+
+/* Global Addons Page */
+.upad-global-addons-wrap {
+    max-width: 1200px;
+}
+
+.upad-groups-container {
+    margin-top: 1.5em;
+}
+
+.upad-group-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    margin-bottom: 1.5em;
+}
+
+.upad-group-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 1em;
+    background: #f9f9f9;
+    border-bottom: 1px solid #eee;
+}
+
+.upad-group-header h3 {
+    margin: 0;
+}
+
+.upad-group-title-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+    flex: 1;
+}
+
+.upad-group-categories {
+    font-size: 12px;
+    color: #666;
+}
+
+.upad-group-categories em {
+    font-style: normal;
+}
+
+.upad-group-actions {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.upad-status.active {
+    background: #d4edda;
+    color: #155724;
+    padding: 0.25em 0.75em;
+    border-radius: 3px;
+}
+
+.upad-status.inactive {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 0.25em 0.75em;
+    border-radius: 3px;
+}
+
+.upad-group-addons {
+    padding: 1em;
+}
+
+.upad-addons-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.upad-addons-table th,
+.upad-addons-table td {
+    padding: 0.75em;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+/* Product Tab */
+.upad-product-addons-wrapper {
+    padding: 1em;
+}
+
+.upad-addon-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    margin-bottom: 0.5em;
+}
+
+.upad-addon-header {
+    display: flex;
+    align-items: center;
+    padding: 0.75em;
+    gap: 0.75em;
+}
+
+.upad-addon-drag-handle {
+    cursor: move;
+    color: #999;
+}
+
+.upad-addon-title {
+    flex: 1;
+    font-weight: 600;
+}
+
+/* Modal */
+.upad-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upad-modal {
+    background: #fff;
+    border-radius: 4px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow: visible;
+    position: relative;
+    z-index: 100001;
+}
+
+.upad-modal-header {
+    display: flex;
+    padding: 1em;
+    border-bottom: 1px solid #ddd;
+}
+
+.upad-modal-header h2 {
+    margin: 0;
+    flex: 1;
+}
+
+.upad-modal-body {
+    padding: 1em;
+    overflow: visible;
+}
+
+.upad-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5em;
+    padding: 1em;
+    border-top: 1px solid #ddd;
+}
+
+/* Fix Select2 dropdown z-index in modal */
+.select2-container--open {
+    z-index: 100002 !important;
+}
+
+.select2-dropdown {
+    z-index: 100002 !important;
+}
+
+/* Make sure Select2 in modal displays properly */
+.upad-modal .select2-container {
+    width: 100% !important;
+}
+
+.upad-modal .select2-container--default .select2-selection--multiple {
+    min-height: 38px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+}
+
+.upad-modal .select2-container--default .select2-selection--multiple .select2-selection__choice {
+    background-color: #2271b1;
+    border: none;
+    color: #fff;
+    padding: 2px 8px;
+    margin: 4px;
+}
+
+.upad-modal .select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+    color: #fff;
+    margin-right: 5px;
+}
+
+.upad-modal .select2-container--default .select2-selection--multiple .select2-selection__choice__remove:hover {
+    color: #fff;
+    background: transparent;
+}
+
+/* Form styling in modal */
+.upad-modal .upad-group-form p {
+    margin-bottom: 1.5em;
+}
+
+.upad-modal .upad-group-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+.upad-modal .upad-group-form input[type="text"],
+.upad-modal .upad-group-form input[type="number"] {
+    width: 100%;
+    padding: 8px;
+}
+
+.upad-modal .upad-group-form input[type="number"] {
+    width: 80px;
+}
+
+.upad-modal .upad-group-form .description {
+    color: #666;
+    font-style: italic;
+    margin-top: 0.25em;
+}
+
+/* Addon Modal Specific */
+.upad-addon-modal {
+    max-width: 700px;
+}
+
+.upad-addon-modal .upad-modal-body {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.upad-form-row {
+    margin-bottom: 1.25em;
+}
+
+.upad-form-row label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+.upad-form-row.upad-checkboxes {
+    display: flex;
+    gap: 2em;
+}
+
+.upad-form-row.upad-checkboxes label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    font-weight: normal;
+}
+
+/* Options Section */
+.upad-options-section {
+    margin-top: 1.5em;
+    padding-top: 1.5em;
+    border-top: 1px solid #ddd;
+}
+
+.upad-options-section h4 {
+    margin: 0 0 1em 0;
+}
+
+.upad-options-list {
+    margin-bottom: 1em;
+}
+
+.upad-option-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.5em;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    margin-bottom: 0.5em;
+}
+
+.upad-option-drag {
+    cursor: move;
+    color: #999;
+}
+
+.upad-option-label {
+    flex: 1;
+    min-width: 150px;
+}
+
+.upad-option-price {
+    width: 80px !important;
+}
+
+.upad-option-price-type {
+    width: 100px !important;
+}
+
+.upad-option-row label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25em;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+.upad-remove-option {
+    color: #a00 !important;
+    text-decoration: none;
+}
+
+.upad-remove-option:hover {
+    color: #dc3232 !important;
+}
+
+.upad-add-option-btn {
+    margin-top: 0.5em;
+}
+
+/* No addons message */
+.upad-no-addons {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 1em;
+}
+
+/* Group footer */
+.upad-group-footer {
+    padding: 1em;
+    background: #f9f9f9;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: flex-start;
+    gap: 0.5em;
+}
+
+/* Variation selector in modal */
+.upad-variations-row select {
+    height: auto;
+    min-height: 100px;
+    padding: 8px;
+}
+
+.upad-variations-row .description {
+    font-size: 12px;
+    color: #666;
+    margin-top: 8px;
+}
+
+/* =====================================================
+   CONDITIONAL LOGIC SECTION
+   ===================================================== */
+.upad-conditional-logic-section {
+    margin: 1.5em 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 0;
+}
+
+.upad-conditional-logic-section h4 {
+    margin: 0;
+    padding: 10px 15px;
+    background: #f9f9f9;
+    border-bottom: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.upad-conditional-logic-section h4 label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.upad-conditional-rules {
+    padding: 15px;
+}
+
+.upad-condition-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.upad-condition-header span {
+    color: #50575e;
+}
+
+.upad-condition-header select {
+    padding: 6px 24px 6px 10px;
+    min-height: 32px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    background-color: #fff;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M5%206l5%205%205-5%202%201-7%207-7-7%202-1z%22%20fill%3D%22%23555%22%2F%3E%3C%2Fsvg%3E');
+    background-repeat: no-repeat;
+    background-position: right 5px center;
+    background-size: 16px 16px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    cursor: pointer;
+    font-size: 13px;
+    color: #2c3338;
+}
+
+.upad-condition-header select:hover {
+    border-color: #2271b1;
+}
+
+.upad-condition-header select:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: none;
+}
+
+.upad-condition-action-select {
+    min-width: 70px;
+}
+
+.upad-condition-relation-select {
+    min-width: 55px;
+}
+
+.upad-condition-rules-list {
+    margin-bottom: 10px;
+}
+
+.upad-condition-rule {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+.upad-condition-rule select,
+.upad-condition-rule input {
+    padding: 6px 10px;
+    min-height: 32px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.upad-condition-rule select {
+    padding-right: 24px;
+    background-color: #fff;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M5%206l5%205%205-5%202%201-7%207-7-7%202-1z%22%20fill%3D%22%23555%22%2F%3E%3C%2Fsvg%3E');
+    background-repeat: no-repeat;
+    background-position: right 5px center;
+    background-size: 16px 16px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    cursor: pointer;
+}
+
+.upad-condition-rule select:hover,
+.upad-condition-rule input:hover {
+    border-color: #2271b1;
+}
+
+.upad-condition-rule select:focus,
+.upad-condition-rule input:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: none;
+}
+
+.upad-condition-addon {
+    min-width: 150px;
+}
+
+.upad-condition-operator {
+    min-width: 120px;
+}
+
+.upad-condition-value {
+    min-width: 100px;
+    flex: 1;
+}
+
+.upad-remove-condition-rule {
+    padding: 2px 8px !important;
+    min-height: 28px;
+    color: #a00;
+}
+
+.upad-add-condition-rule {
+    font-size: 13px;
+    color: #2271b1;
+    border-color: #2271b1;
+}
+
+.upad-add-condition-rule:hover {
+    background: #f0f7fc;
+    border-color: #0a4b78;
+    color: #0a4b78;
+}
+
+/* =====================================================
+   TIERED PRICING 
+   ===================================================== */
+.upad-tiered-pricing-section {
+    margin-top: 10px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+.upad-tiered-pricing-section h5 {
+    margin: 0 0 10px 0;
+    font-size: 12px;
+}
+
+.upad-tier-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+    align-items: center;
+}
+
+.upad-tier-row label {
+    font-size: 11px;
+    color: #666;
+}
+
+.upad-tier-row input {
+    width: 70px;
+    padding: 4px;
+}
+
+.upad-tier-remove {
+    color: #a00;
+    cursor: pointer;
+}
+
+/* =====================================================
+   IMAGE/COLOR SWATCH OPTION FIELDS
+   ===================================================== */
+.upad-option-swatch-fields {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.upad-option-image-preview {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.upad-option-image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.upad-option-color-picker {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Parent option selector for dependent dropdowns */
+.upad-parent-option-select {
+    margin-top: 8px;
+}
+
+.upad-parent-option-select label {
+    display: block;
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+/* =====================================================
+   MIGRATION PAGE
+   ===================================================== */
+.upad-migrate-page {
+    max-width: 800px;
+}
+
+.upad-source-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.upad-source-card h3 {
+    margin-top: 0;
+}
+
+.upad-source-card.detected {
+    border-left: 4px solid #00a32a;
+}
+
+.upad-source-card.not-detected {
+    border-left: 4px solid #dba617;
+    opacity: 0.7;
+}
+
+.upad-detected-info {
+    color: #00a32a;
+    margin: 10px 0;
+}
+
+.upad-not-detected-info {
+    color: #996800;
+    margin: 10px 0;
+}
+
+.upad-detected-info .dashicons,
+.upad-not-detected-info .dashicons {
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+.upad-migrate-preview {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.upad-preview-content {
+    max-height: 400px;
+    overflow-y: auto;
+    margin: 15px 0;
+}
+
+.upad-preview-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.upad-preview-table th,
+.upad-preview-table td {
+    padding: 8px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.upad-preview-table th {
+    background: #f6f7f7;
+}
+
+.upad-migrate-options {
+    margin: 15px 0;
+    padding: 15px;
+    background: #fff8e5;
+    border-radius: 4px;
+}
+
+.upad-migrate-actions {
+    margin-top: 20px;
+}
+
+.upad-migrate-actions .button {
+    margin-right: 10px;
+}
+
+.upad-progress-bar {
+    height: 20px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.upad-progress-fill {
+    height: 100%;
+    background: #0073aa;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.upad-progress-text {
+    text-align: center;
+    color: #666;
+}
+
+.upad-migrate-results {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.upad-results-content .success {
+    color: #00a32a;
+}
+
+.upad-results-content .error {
+    color: #d63638;
+}

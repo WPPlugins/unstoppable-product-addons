@@ -1,0 +1,859 @@
+/**
+ * WooCommerce Options Studio - Frontend Styles
+ * Native WooCommerce styling for seamless integration
+ */
+
+/* Wrapper */
+.upad-addons-wrapper {
+    margin: 1.5em 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    width: 100% !important;
+}
+
+/* Single Addon */
+.upad-addons-wrapper .upad-addon {
+    margin-bottom: 1.5em !important;
+    padding-bottom: 1em !important;
+    border-bottom: 1px solid #eee !important;
+    display: block !important;
+    width: 100% !important;
+}
+
+.upad-addons-wrapper .upad-addon:last-child {
+    border-bottom: none !important;
+    margin-bottom: 0 !important;
+}
+
+/* Title */
+.upad-addons-wrapper .upad-addon-title {
+    display: block !important;
+    font-weight: 600 !important;
+    margin-bottom: 0.5em !important;
+    color: #333 !important;
+    font-size: 1em !important;
+}
+
+.upad-addons-wrapper .upad-addon-title .upad-required {
+    color: #e2401c !important;
+    margin-left: 3px !important;
+}
+
+/* Description */
+.upad-addons-wrapper .upad-addon-description {
+    font-size: 0.9em !important;
+    color: #666 !important;
+    margin-bottom: 0.75em !important;
+    display: block !important;
+}
+
+/* Fields */
+.upad-field {
+    width: 100%;
+    max-width: 100%;
+}
+
+.upad-dropdown {
+    padding: 0.5em;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    background: #fff;
+}
+
+/* Radio & Checkbox Groups */
+.upad-addons-wrapper .upad-radio-group,
+.upad-addons-wrapper .upad-checkbox-group {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.5em !important;
+    width: 100% !important;
+}
+
+.upad-addons-wrapper .upad-radio-label,
+.upad-addons-wrapper .upad-checkbox-label {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 0.75em !important;
+    cursor: pointer;
+    padding: 0.75em 1em !important;
+    border: 1px solid #ddd !important;
+    border-radius: 4px !important;
+    transition: border-color 0.2s, background-color 0.2s;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    background: #fff !important;
+}
+
+.upad-addons-wrapper .upad-radio-label:hover,
+.upad-addons-wrapper .upad-checkbox-label:hover {
+    border-color: #999 !important;
+    background-color: #f9f9f9 !important;
+}
+
+.upad-addons-wrapper .upad-radio-label input[type="radio"],
+.upad-addons-wrapper .upad-checkbox-label input[type="checkbox"] {
+    flex-shrink: 0 !important;
+    width: 18px !important;
+    height: 18px !important;
+    margin: 0 !important;
+    position: relative !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.upad-addons-wrapper .upad-radio-text,
+.upad-addons-wrapper .upad-checkbox-text {
+    flex: 1 !important;
+    font-weight: 400 !important;
+    color: #333 !important;
+}
+
+.upad-addons-wrapper .upad-radio-label input:checked + .upad-radio-text,
+.upad-addons-wrapper .upad-checkbox-label input:checked + .upad-checkbox-text {
+    font-weight: 600 !important;
+}
+
+.upad-addons-wrapper .upad-option-price {
+    margin-left: auto !important;
+    color: #666 !important;
+    font-size: 0.9em !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+/* Image Selection */
+.upad-image-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.upad-image-label {
+    flex: 0 0 calc(25% - 0.75em);
+    max-width: calc(25% - 0.75em);
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid #eee;
+    border-radius: 5px;
+    padding: 0.5em;
+    transition: border-color 0.2s;
+}
+
+.upad-image-label:hover {
+    border-color: #999;
+}
+
+.upad-image-label input {
+    position: absolute;
+    opacity: 0;
+}
+
+.upad-image-label input:checked + .upad-image-wrap {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+.upad-image-wrap {
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+.upad-image-wrap img {
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+}
+
+.upad-image-text {
+    display: block;
+    font-size: 0.85em;
+    color: #333;
+}
+
+/* Text Inputs */
+.upad-addons-wrapper .upad-text-input,
+.upad-addons-wrapper .upad-textarea,
+.upad-addons-wrapper input[type="text"].upad-field,
+.upad-addons-wrapper input[type="number"].upad-field,
+.upad-addons-wrapper input[type="email"].upad-field,
+.upad-addons-wrapper textarea.upad-field {
+    width: 100% !important;
+    padding: 0.75em !important;
+    border: 1px solid #ddd !important;
+    border-radius: 4px !important;
+    background: #fff !important;
+    font-size: 1em !important;
+    line-height: 1.4 !important;
+    box-sizing: border-box !important;
+}
+
+.upad-addons-wrapper .upad-text-input:focus,
+.upad-addons-wrapper .upad-textarea:focus,
+.upad-addons-wrapper input.upad-field:focus,
+.upad-addons-wrapper textarea.upad-field:focus {
+    border-color: #0073aa !important;
+    outline: none !important;
+    box-shadow: 0 0 0 1px #0073aa !important;
+}
+
+.upad-addons-wrapper .upad-textarea {
+    resize: vertical;
+    min-height: 100px !important;
+}
+
+.upad-char-counter {
+    font-size: 0.85em;
+    color: #666;
+    text-align: right;
+    margin-top: 0.25em;
+}
+
+/* Price Input */
+.upad-price-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.upad-currency-symbol {
+    font-weight: 600;
+    color: #333;
+}
+
+.upad-price-input {
+    width: 120px;
+    padding: 0.5em;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+/* Quantity */
+.upad-quantity-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    max-width: 150px;
+}
+
+.upad-qty-btn {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #ddd;
+    background: #f7f7f7;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upad-qty-btn:hover {
+    background: #eee;
+}
+
+.upad-qty-minus {
+    border-radius: 3px 0 0 3px;
+}
+
+.upad-qty-plus {
+    border-radius: 0 3px 3px 0;
+}
+
+.upad-quantity-input {
+    width: 60px;
+    height: 36px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-left: none;
+    border-right: none;
+    -moz-appearance: textfield;
+}
+
+.upad-quantity-input::-webkit-outer-spin-button,
+.upad-quantity-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Date Picker */
+.upad-datepicker {
+    width: 200px;
+    padding: 0.5em;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* Color Picker */
+.upad-color-picker {
+    width: 60px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* File Upload */
+.upad-file-upload-wrapper {
+    margin: 0.5em 0;
+}
+
+.upad-file-dropzone {
+    border: 2px dashed #ddd;
+    border-radius: 5px;
+    padding: 2em;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s;
+    position: relative;
+}
+
+.upad-file-dropzone:hover,
+.upad-file-dropzone.dragover {
+    border-color: #0073aa;
+    background-color: #f0f7fc;
+}
+
+.upad-file-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.upad-dropzone-icon {
+    font-size: 40px;
+    color: #999;
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+.upad-dropzone-text {
+    display: block;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.25em;
+}
+
+.upad-dropzone-info {
+    display: block;
+    font-size: 0.85em;
+    color: #666;
+}
+
+.upad-uploaded-files-list {
+    margin-top: 1em;
+}
+
+.upad-uploaded-file {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.5em;
+    background: #f7f7f7;
+    border-radius: 3px;
+    margin-bottom: 0.5em;
+}
+
+.upad-uploaded-file .file-name {
+    flex: 1;
+}
+
+.upad-uploaded-file .file-size {
+    color: #666;
+    font-size: 0.85em;
+}
+
+.upad-uploaded-file .remove-file {
+    color: #e2401c;
+    cursor: pointer;
+    padding: 0.25em;
+}
+
+/* Field Price Info */
+.upad-field-price-info {
+    display: inline-block;
+    margin-left: 0.5em;
+    color: #0073aa;
+    font-weight: 600;
+}
+
+/* Stock Badges */
+.upad-stock-badge {
+    display: inline-block;
+    padding: 0.15em 0.5em;
+    font-size: 0.75em;
+    border-radius: 3px;
+    margin-left: 0.5em;
+}
+
+.upad-out-of-stock-badge {
+    background: #fce4e4;
+    color: #a00;
+}
+
+.upad-low-stock-badge {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.upad-out-of-stock {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Totals */
+.upad-totals-wrapper {
+    margin: 1.5em 0;
+    padding: 1em;
+    background: #f7f7f7;
+    border-radius: 5px;
+}
+
+.upad-product-addon-totals {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 0.5em 1em;
+    margin: 0;
+}
+
+.upad-product-addon-totals dt {
+    font-weight: 400;
+    color: #666;
+}
+
+.upad-product-addon-totals dd {
+    text-align: right;
+    margin: 0;
+}
+
+.upad-grand-total-label,
+.upad-grand-total-value {
+    font-weight: 700;
+    font-size: 1.1em;
+    color: #333;
+    padding-top: 0.5em;
+    border-top: 1px solid #ddd;
+}
+
+/* Validation Errors */
+.upad-addon.has-error .upad-addon-title {
+    color: #e2401c;
+}
+
+.upad-addon.has-error .upad-field {
+    border-color: #e2401c;
+}
+
+.upad-error-message {
+    color: #e2401c;
+    font-size: 0.85em;
+    margin-top: 0.25em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .upad-image-label {
+        flex: 0 0 calc(50% - 0.5em);
+        max-width: calc(50% - 0.5em);
+    }
+}
+
+@media (max-width: 480px) {
+    .upad-image-label {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+/* Hidden addons (variation-restricted) */
+.upad-addon.upad-addon-hidden {
+    display: none !important;
+}
+
+/* Selection hint for min/max */
+.upad-selection-hint {
+    font-size: 0.875em;
+    color: #666;
+    margin: 0 0 0.75em 0;
+    font-style: italic;
+}
+
+/* Error state */
+.upad-addon.upad-addon-error {
+    border-left: 3px solid #d63638;
+    padding-left: 1em;
+    background-color: #fcf0f1;
+}
+
+.upad-addon.upad-addon-error .upad-addon-title {
+    color: #d63638;
+}
+
+/* Disabled checkbox styling */
+.upad-checkbox:disabled + .upad-checkbox-text {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.upad-checkbox-label:has(.upad-checkbox:disabled) {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Quantity-linked option selector */
+.upad-qty-option {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 0.75em;
+    margin-bottom: 0.5em;
+    background: #f9f9f9;
+    border-radius: 4px;
+    flex-wrap: wrap;
+}
+
+.upad-qty-option .upad-option-label {
+    flex: 1;
+    font-weight: 500;
+    min-width: 120px;
+}
+
+.upad-qty-option .upad-option-price {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.upad-qty-selector {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.upad-option-qty-minus,
+.upad-option-qty-plus {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    transition: background 0.2s;
+}
+
+.upad-option-qty-minus:hover,
+.upad-option-qty-plus:hover {
+    background: #f0f0f0;
+}
+
+.upad-option-qty-minus:disabled,
+.upad-option-qty-plus:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.upad-option-qty-minus {
+    border-radius: 4px 0 0 4px;
+}
+
+.upad-option-qty-plus {
+    border-radius: 0 4px 4px 0;
+}
+
+.upad-option-qty-input {
+    width: 50px;
+    height: 32px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-left: none;
+    border-right: none;
+    font-size: 14px;
+    -moz-appearance: textfield;
+}
+
+.upad-option-qty-input::-webkit-outer-spin-button,
+.upad-option-qty-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Quantity total counter */
+.upad-qty-total {
+    margin-top: 1em;
+    padding: 0.75em;
+    background: #fff3cd;
+    border-radius: 4px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.upad-qty-total.upad-qty-complete {
+    background: #d4edda;
+    color: #155724;
+}
+
+.upad-qty-total.upad-qty-incomplete {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.upad-qty-total-count {
+    font-weight: 700;
+}
+
+/* =====================================================
+   IMAGE SWATCHES
+   ===================================================== */
+.upad-swatches-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.upad-swatch-label {
+    position: relative;
+    cursor: pointer;
+    border: 2px solid #ddd;
+    overflow: hidden;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.upad-swatches-square .upad-swatch-label {
+    border-radius: 4px;
+}
+
+.upad-swatches-rounded .upad-swatch-label {
+    border-radius: 8px;
+}
+
+.upad-swatches-circle .upad-swatch-label {
+    border-radius: 50%;
+}
+
+.upad-swatch-input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.upad-swatch-input:checked + .upad-swatch-visual {
+    border-color: #2271b1;
+}
+
+.upad-swatch-label:has(.upad-swatch-input:checked) {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.3);
+}
+
+.upad-swatch-visual {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.upad-swatch-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.upad-swatch-color {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.upad-swatch-placeholder {
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #666;
+}
+
+.upad-swatch-text {
+    font-size: 11px;
+    text-align: center;
+    padding: 2px 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}
+
+.upad-swatch-price {
+    font-size: 10px;
+    color: #666;
+}
+
+/* =====================================================
+   DATETIME PICKER
+   ===================================================== */
+.upad-datetime-wrapper {
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+}
+
+.upad-datetime-date,
+.upad-datetime-time {
+    flex: 1;
+    min-width: 150px;
+}
+
+.upad-datetime-date label,
+.upad-datetime-time label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.25em;
+    font-size: 0.9em;
+}
+
+.upad-datetime-date-input,
+.upad-datetime-time-input {
+    width: 100%;
+    padding: 0.5em;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* =====================================================
+   DIMENSIONS / FORMULA
+   ===================================================== */
+.upad-dimensions-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    align-items: flex-end;
+}
+
+.upad-dimension-input {
+    flex: 1;
+    min-width: 100px;
+}
+
+.upad-dimension-input label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.25em;
+    font-size: 0.9em;
+}
+
+.upad-dimension-input input {
+    width: 100%;
+    padding: 0.5em;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.upad-dimension-price {
+    flex: 0 0 100%;
+    padding: 0.75em;
+    background: #f5f5f5;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-top: 0.5em;
+}
+
+.upad-dimension-price-value {
+    color: #2271b1;
+    font-size: 1.1em;
+}
+
+/* =====================================================
+   SECTION / ACCORDION
+   ===================================================== */
+.upad-section-wrapper {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 1em;
+    overflow: hidden;
+}
+
+.upad-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+    background: #f9f9f9;
+    cursor: pointer;
+    user-select: none;
+}
+
+.upad-section-header:hover {
+    background: #f0f0f0;
+}
+
+.upad-section-title {
+    font-weight: 600;
+    margin: 0;
+}
+
+.upad-section-toggle {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s;
+}
+
+.upad-section-toggle::after {
+    content: '';
+    border: solid #666;
+    border-width: 0 2px 2px 0;
+    padding: 4px;
+    transform: rotate(45deg);
+}
+
+.upad-section-wrapper.collapsed .upad-section-toggle::after {
+    transform: rotate(-45deg);
+}
+
+.upad-section-content {
+    padding: 1em;
+    border-top: 1px solid #ddd;
+}
+
+.upad-section-wrapper.collapsed .upad-section-content {
+    display: none;
+}
+
+.upad-section-count {
+    font-size: 0.85em;
+    color: #666;
+    margin-left: 0.5em;
+}
+
+/* =====================================================
+   CONDITIONAL LOGIC - HIDDEN STATE
+   ===================================================== */
+.upad-condition-hidden {
+    display: none !important;
+}
+
+/* =====================================================
+   CHARACTER PRICING INFO
+   ===================================================== */
+.upad-char-price-info {
+    font-size: 0.85em;
+    color: #666;
+    margin-top: 0.5em;
+}
+
+.upad-char-price-current {
+    color: #2271b1;
+    font-weight: 500;
+}
